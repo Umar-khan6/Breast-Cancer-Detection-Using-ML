@@ -1,0 +1,19 @@
+
+# Core Libraries
+numpy
+pandas
+matplotlib
+
+# Deep Learning
+tensorflow
+keras
+
+# Image Processing
+Pillow
+
+# Report Generation
+reportlab
+
+# Optional: For Jupyter/Colab usage
+notebook
+jupyter
