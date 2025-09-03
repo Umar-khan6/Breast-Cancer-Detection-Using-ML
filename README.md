@@ -35,11 +35,11 @@ We trained and compared **a Custom CNN** and **a Transfer Learning model (VGG16)
 
 | CNN Training Curve             | VGG16 Training Curve             |
 | ------------------------------ | -------------------------------- |
-| ![CNN](images/cnn_history.png) | ![VGG16](images/vgg_history.png) |
+| ![CNN](breast-cancer-classification-ml/images/cnn_history.png) | ![VGG16](breast-cancer-classification-ml/images/vgg_history.png) |
 
 | Types of Tumors                          | Sample Predictions                        |
 | ------------------------------           | --------------------------------          |
-| ![Tumor's Type](images/TypesofTumor.png) | ![Samples](images/sample_predictions.png) | 
+| ![Tumor's Type](breast-cancer-classification-ml/images/Types_of_Tumor.png) | ![Samples](breast-cancer-classification-ml/images/sample_predictions.png) | 
 
 ---
 
@@ -74,7 +74,7 @@ breast-cancer-classification-ml/
 ### 1. Clone Repository
 
 ```bash
-git clone https://github.com/Umar-khan6/breast-cancer-detection-using-ML.git
+git clone https://github.com/Umar-khan6/Breast-Cancer-Detection-Using-ML.git
 cd breast-cancer-detection-using-ml
 ```
 
